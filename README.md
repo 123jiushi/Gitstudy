@@ -1,0 +1,2 @@
+# Gitstudy
+about study git
